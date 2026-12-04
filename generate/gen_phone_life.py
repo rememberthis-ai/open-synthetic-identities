@@ -230,18 +230,18 @@ PEOPLE = {
         person("Kai", role="Mira's best friend from school, friend", photos=35, first="2024-07-06",
                last="2026-11-14"),
         person("Hannah Weber", "Jonas's partner", photos=19, first="2020-09-05", last="2026-06-07"),
-        person("Mr Brandt", role="Mira's teacher", photos=3, first="2024-07-06", last="2026-06-24"),
+        person("Jana Brandt", role="Mira's teacher", photos=3, first="2024-07-06", last="2026-06-24"),
     ],
 }
 
 # ── The questions the Mac asked about the life ─────────────────────────────────────────────────────────────────
 QUESTIONS = [
     ("q-20261129-what-did-mira-call-the-kite", "2025-08", "What did Mira call the kite Rosa sent?",
-     "She shouts a name in the voice memo from 16 August as it goes up, but the wind takes most of it.",
-     "life-question"),
+     "She shouts a name in the voice memo from 16 August as it goes up, but the wind takes most of it.", ""),
     ("q-20261129-what-brought-you-back-to-climbing", "2025",
      "You climbed again in April after almost a year off. What brought you back?",
-     "The photos start again on 19 April, at the wall with Jonas. Nothing before that says why.", ""),
+     "The photos start again on 19 April, at the wall with Jonas. Nothing before that says why.",
+     "life-question"),
 ]
 
 

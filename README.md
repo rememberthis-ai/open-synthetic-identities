@@ -34,6 +34,8 @@ open-synthetic-identities/
     clerkai/              # receipts (PNG), statements (CSV), period-close run state
     transcriber/          # audio fixtures + expected transcripts
     rememberthis/         # photo-set manifest, memo fixtures, Life Book states
+      phone-life/         # the life as a Mac copies it to the iPhone (pieces, people, questions);
+                          #   generate/gen_phone_life.py; the app's App Store screenshots read it
     revenueassistant/
       dealmaker/          # an invented advisory's mail, CRM and folder, with an answer key
   shots/                  # per-brand screenshot shot-list manifests (capture rig)

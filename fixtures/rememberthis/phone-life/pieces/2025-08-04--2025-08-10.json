@@ -1,0 +1,84 @@
+{
+ "front": {
+  "piece": {
+   "slug": "2025-08-04..2025-08-10",
+   "kind": "span",
+   "label": "4–10 August 2025",
+   "title": "A week in the Allgäu",
+   "start": "2025-08-04",
+   "end": "2025-08-10",
+   "status": "edited",
+   "written_at": "2026-11-29T03:12:00Z",
+   "photos": [
+    "BDBE8CCC-8901-5B0F-8C6B-01095B8DD086"
+   ],
+   "people": [
+    {
+     "name": "Sam Okafor",
+     "slug": null,
+     "role": "your partner",
+     "child": false
+    },
+    {
+     "name": "Mira",
+     "slug": null,
+     "role": "your daughter",
+     "child": true
+    }
+   ],
+   "excerpt": "Seven days at the hut above Oberstdorf, and the morning Mira walked the whole trail herself.",
+   "counts": {
+    "photos": 96,
+    "memos": 4
+   },
+   "path": null,
+   "rel": "Notes/life/events/2025/2025-08-04-2025-08-10.md"
+  },
+  "story": "Seven days at the hut above Oberstdorf. Sam had found it in March, on a night when nobody could sleep.\n\n![The trail on the Thursday](photo:BDBE8CCC-8901-5B0F-8C6B-01095B8DD086)\n\nMira walked the whole trail on the Thursday and slept for eleven hours.",
+  "working": [],
+  "trail": [
+   {
+    "slug": "life",
+    "label": "Your life"
+   },
+   {
+    "slug": "2020s",
+    "label": "The 2020s"
+   },
+   {
+    "slug": "2025",
+    "label": "2025"
+   },
+   {
+    "slug": "2025-08",
+    "label": "August 2025"
+   }
+  ],
+  "parent": "2025-08",
+  "children": []
+ },
+ "back": {
+  "written_at": "2026-11-29T03:12:00Z",
+  "based_on": true,
+  "trails": [
+   {
+    "key": "photos",
+    "label": "Photos",
+    "count": 96,
+    "used": 9
+   },
+   {
+    "key": "memos",
+    "label": "Voice memos",
+    "count": 4,
+    "used": 1
+   }
+  ],
+  "since": [],
+  "rows": [],
+  "rows_title": "Day by day",
+  "working": [],
+  "questions": [],
+  "not_connected": []
+ }
+}

@@ -1,0 +1,321 @@
+{
+ "front": {
+  "piece": {
+   "slug": "life",
+   "kind": "life",
+   "label": "Your life",
+   "title": null,
+   "start": "2014-01-01",
+   "end": "2026-12-31",
+   "status": "archive",
+   "written_at": null,
+   "photos": [],
+   "people": [
+    {
+     "name": "Sam Okafor",
+     "slug": null,
+     "role": "your partner",
+     "child": false
+    },
+    {
+     "name": "Mira",
+     "slug": null,
+     "role": "your daughter",
+     "child": true
+    },
+    {
+     "name": "Jonas Weber",
+     "slug": null,
+     "role": "climbing partner since university",
+     "child": false
+    },
+    {
+     "name": "Rosa Carter",
+     "slug": null,
+     "role": "your mother, in Manchester",
+     "child": false
+    }
+   ],
+   "excerpt": null,
+   "counts": {
+    "photos": 5603,
+    "memos": 140
+   },
+   "path": null,
+   "rel": null
+  },
+  "story": "Twelve years, two cities, one small family. You left Manchester in 2016 with a design degree, a climbing rope and Jonas's number, and found a flat by the Landwehr Canal.\n\nSam came the next summer and Mira in the spring of 2019. In 2022 you went out on your own as Carter Studio, and last year you went back to the rock.",
+  "working": [],
+  "trail": [],
+  "parent": null,
+  "children": [
+   {
+    "slug": "era-5",
+    "kind": "era",
+    "label": "Back to the rock",
+    "title": "Back to the rock",
+    "start": "2025-01-01",
+    "end": "2026-12-31",
+    "status": "drafted",
+    "written_at": "2026-11-29T03:12:00Z",
+    "photos": [
+     "62B4A740-4000-5F00-BB14-8D7E6306614A"
+    ],
+    "people": [
+     {
+      "name": "Sam Okafor",
+      "slug": null,
+      "role": "your partner",
+      "child": false
+     },
+     {
+      "name": "Mira",
+      "slug": null,
+      "role": "your daughter",
+      "child": true
+     },
+     {
+      "name": "Jonas Weber",
+      "slug": null,
+      "role": "climbing partner since university",
+      "child": false
+     }
+    ],
+    "excerpt": "The studio found its pace, Mira started school, and you and Jonas went back to the rock.",
+    "counts": {
+     "photos": 412,
+     "memos": 23
+    },
+    "path": null,
+    "rel": null
+   },
+   {
+    "slug": "era-4",
+    "kind": "era",
+    "label": "Carter Studio",
+    "title": "Carter Studio",
+    "start": "2022-01-01",
+    "end": "2024-12-31",
+    "status": "drafted",
+    "written_at": "2026-11-29T03:12:00Z",
+    "photos": [
+     "16BC0B53-AAF6-597E-B92F-29B9FA1B1C24"
+    ],
+    "people": [
+     {
+      "name": "Priya Sharma",
+      "slug": null,
+      "role": "Northlight, the studio's biggest client",
+      "child": false
+     },
+     {
+      "name": "Sam Okafor",
+      "slug": null,
+      "role": "your partner",
+      "child": false
+     },
+     {
+      "name": "Mira",
+      "slug": null,
+      "role": "your daughter",
+      "child": true
+     }
+    ],
+    "excerpt": "A desk at Werkraum, a first client in Amsterdam, and a studio with your name on the door.",
+    "counts": {
+     "photos": 1184,
+     "memos": 41
+    },
+    "path": null,
+    "rel": null
+   },
+   {
+    "slug": "era-3",
+    "kind": "era",
+    "label": "Mira arrives",
+    "title": "Mira arrives",
+    "start": "2019-01-01",
+    "end": "2021-12-31",
+    "status": "drafted",
+    "written_at": "2026-11-29T03:12:00Z",
+    "photos": [
+     "3BCA3870-66F5-5B8A-A7BA-48F9791BDFA0"
+    ],
+    "people": [
+     {
+      "name": "Sam Okafor",
+      "slug": null,
+      "role": "your partner",
+      "child": false
+     },
+     {
+      "name": "Mira",
+      "slug": null,
+      "role": "your daughter",
+      "child": true
+     },
+     {
+      "name": "Rosa Carter",
+      "slug": null,
+      "role": "your mother, in Manchester",
+      "child": false
+     }
+    ],
+    "excerpt": "Three years measured in first things: first smile, first steps, first word (it was “more”).",
+    "counts": {
+     "photos": 2306,
+     "memos": 58
+    },
+    "path": null,
+    "rel": null
+   },
+   {
+    "slug": "era-2",
+    "kind": "era",
+    "label": "Berlin",
+    "title": "Berlin",
+    "start": "2016-07-01",
+    "end": "2018-12-31",
+    "status": "drafted",
+    "written_at": "2026-11-29T03:12:00Z",
+    "photos": [
+     "60CC9841-ABA2-5939-992F-238B75D908D1"
+    ],
+    "people": [
+     {
+      "name": "Sam Okafor",
+      "slug": null,
+      "role": "your partner",
+      "child": false
+     },
+     {
+      "name": "Jonas Weber",
+      "slug": null,
+      "role": "climbing partner since university",
+      "child": false
+     }
+    ],
+    "excerpt": "An empty flat by the canal, a city in a language you did not speak yet, and Sam.",
+    "counts": {
+     "photos": 967,
+     "memos": 12
+    },
+    "path": null,
+    "rel": null
+   },
+   {
+    "slug": "era-1",
+    "kind": "era",
+    "label": "Manchester",
+    "title": "Manchester",
+    "start": "2014-01-01",
+    "end": "2016-06-30",
+    "status": "drafted",
+    "written_at": "2026-11-29T03:12:00Z",
+    "photos": [
+     "074F4283-61BB-5AB1-99F3-DB38A7E335DD"
+    ],
+    "people": [
+     {
+      "name": "Rosa Carter",
+      "slug": null,
+      "role": "your mother, in Manchester",
+      "child": false
+     },
+     {
+      "name": "Jonas Weber",
+      "slug": null,
+      "role": "climbing partner since university",
+      "child": false
+     }
+    ],
+    "excerpt": "A degree, a first job at an agency, and every weekend you could get on gritstone.",
+    "counts": {
+     "photos": 734,
+     "memos": 6
+    },
+    "path": null,
+    "rel": null
+   },
+   {
+    "slug": "2020s",
+    "kind": "decade",
+    "label": "The 2020s",
+    "title": null,
+    "start": "2020-01-01",
+    "end": "2029-12-31",
+    "status": "archive",
+    "written_at": null,
+    "photos": [],
+    "people": [],
+    "excerpt": null,
+    "counts": {
+     "photos": 3402,
+     "memos": 101
+    },
+    "path": null,
+    "rel": null
+   },
+   {
+    "slug": "2010s",
+    "kind": "decade",
+    "label": "The 2010s",
+    "title": null,
+    "start": "2010-01-01",
+    "end": "2019-12-31",
+    "status": "archive",
+    "written_at": null,
+    "photos": [],
+    "people": [],
+    "excerpt": null,
+    "counts": {
+     "photos": 2201,
+     "memos": 39
+    },
+    "path": null,
+    "rel": null
+   }
+  ]
+ },
+ "back": {
+  "written_at": "2026-11-29T03:12:00Z",
+  "based_on": true,
+  "trails": [
+   {
+    "key": "photos",
+    "label": "Photos",
+    "count": 5603,
+    "used": 212
+   },
+   {
+    "key": "memos",
+    "label": "Voice memos",
+    "count": 140,
+    "used": 31
+   },
+   {
+    "key": "notes",
+    "label": "Notes",
+    "count": 86,
+    "used": 9
+   }
+  ],
+  "since": [],
+  "rows": [
+   {
+    "label": "The 2020s",
+    "detail": "3,402 photos · 101 memos",
+    "slug": "2020s"
+   },
+   {
+    "label": "The 2010s",
+    "detail": "2,201 photos · 39 memos",
+    "slug": "2010s"
+   }
+  ],
+  "rows_title": "Decade by decade",
+  "working": [],
+  "questions": [],
+  "not_connected": []
+ }
+}

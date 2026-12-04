@@ -1,0 +1,396 @@
+{
+ "front": {
+  "piece": {
+   "slug": "2025",
+   "kind": "year",
+   "label": "2025",
+   "title": "The year we went back to the rock",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "status": "edited",
+   "written_at": "2026-11-29T03:12:00Z",
+   "photos": [
+    "99D079B0-A7E6-5A12-8329-8933C1C33BDA"
+   ],
+   "people": [
+    {
+     "name": "Sam Okafor",
+     "slug": null,
+     "role": "your partner",
+     "child": false
+    },
+    {
+     "name": "Mira",
+     "slug": null,
+     "role": "your daughter",
+     "child": true
+    },
+    {
+     "name": "Jonas Weber",
+     "slug": null,
+     "role": "climbing partner since university",
+     "child": false
+    },
+    {
+     "name": "Priya Sharma",
+     "slug": null,
+     "role": "Northlight, the studio's biggest client",
+     "child": false
+    }
+   ],
+   "excerpt": "You started the year tired.",
+   "counts": {
+    "photos": 618,
+    "memos": 25
+   },
+   "path": null,
+   "rel": null
+  },
+  "story": "You started the year tired. The studio had three clients at once over the winter, and the only climbing was a promise to Jonas every few weeks.\n\nApril changed it. Jonas turned up at the door with two pairs of shoes and a day pass, and by the end of the afternoon you were already planning the Frankenjura.\n\n![Back at the wall with Jonas, 19 April](photo:99D079B0-A7E6-5A12-8329-8933C1C33BDA)\n\nThe rest of the year followed from that: a week in the mountains with Sam and Mira, Madrid on your own, and a December that smelled of cinnamon.",
+  "working": [],
+  "trail": [
+   {
+    "slug": "life",
+    "label": "Your life"
+   },
+   {
+    "slug": "2020s",
+    "label": "The 2020s"
+   }
+  ],
+  "parent": "2020s",
+  "children": [
+   {
+    "slug": "2025-08-04..2025-08-10",
+    "kind": "span",
+    "label": "4–10 August 2025",
+    "title": "A week in the Allgäu",
+    "start": "2025-08-04",
+    "end": "2025-08-10",
+    "status": "edited",
+    "written_at": "2026-11-29T03:12:00Z",
+    "photos": [
+     "BDBE8CCC-8901-5B0F-8C6B-01095B8DD086"
+    ],
+    "people": [
+     {
+      "name": "Sam Okafor",
+      "slug": null,
+      "role": "your partner",
+      "child": false
+     },
+     {
+      "name": "Mira",
+      "slug": null,
+      "role": "your daughter",
+      "child": true
+     }
+    ],
+    "excerpt": "Seven days at the hut above Oberstdorf, and the morning Mira walked the whole trail herself.",
+    "counts": {
+     "photos": 96,
+     "memos": 4
+    },
+    "path": null,
+    "rel": "Notes/life/events/2025/2025-08-04-2025-08-10.md"
+   },
+   {
+    "slug": "2025-11",
+    "kind": "month",
+    "label": "November 2025",
+    "title": "Flour on everything",
+    "start": "2025-11-01",
+    "end": "2025-11-30",
+    "status": "edited",
+    "written_at": "2026-11-29T03:12:00Z",
+    "photos": [
+     "27AB2C80-E98E-5E9A-BDA6-2E2619AB62F3"
+    ],
+    "people": [
+     {
+      "name": "Mira",
+      "slug": null,
+      "role": "your daughter",
+      "child": true
+     },
+     {
+      "name": "Sam Okafor",
+      "slug": null,
+      "role": "your partner",
+      "child": false
+     }
+    ],
+    "excerpt": "Advent started early: Mira wanted to bake every weekend, and so you did.",
+    "counts": {
+     "photos": 88,
+     "memos": 3
+    },
+    "path": null,
+    "rel": null
+   },
+   {
+    "slug": "2025-09",
+    "kind": "month",
+    "label": "September 2025",
+    "title": "Madrid, alone",
+    "start": "2025-09-01",
+    "end": "2025-09-30",
+    "status": "edited",
+    "written_at": "2026-11-29T03:12:00Z",
+    "photos": [
+     "1C335BF0-FD55-5534-A904-2FC08411F9AA"
+    ],
+    "people": [
+     {
+      "name": "Priya Sharma",
+      "slug": null,
+      "role": "Northlight, the studio's biggest client",
+      "child": false
+     }
+    ],
+    "excerpt": "Four days in Madrid for the conference, and the first coffee in years nobody interrupted.",
+    "counts": {
+     "photos": 54,
+     "memos": 2
+    },
+    "path": null,
+    "rel": null
+   },
+   {
+    "slug": "2025-08",
+    "kind": "month",
+    "label": "August 2025",
+    "title": "Kites and mountains",
+    "start": "2025-08-01",
+    "end": "2025-08-31",
+    "status": "edited",
+    "written_at": "2026-11-29T03:12:00Z",
+    "photos": [
+     "BDBE8CCC-8901-5B0F-8C6B-01095B8DD086"
+    ],
+    "people": [
+     {
+      "name": "Sam Okafor",
+      "slug": null,
+      "role": "your partner",
+      "child": false
+     },
+     {
+      "name": "Mira",
+      "slug": null,
+      "role": "your daughter",
+      "child": true
+     },
+     {
+      "name": "Rosa Carter",
+      "slug": null,
+      "role": "your mother, in Manchester",
+      "child": false
+     },
+     {
+      "name": "Jonas Weber",
+      "slug": null,
+      "role": "climbing partner since university",
+      "child": false
+     }
+    ],
+    "excerpt": "The month started up a mountain and ended on Tempelhof with Rosa's kite.",
+    "counts": {
+     "photos": 171,
+     "memos": 6
+    },
+    "path": null,
+    "rel": null
+   },
+   {
+    "slug": "2025-07",
+    "kind": "month",
+    "label": "July 2025",
+    "title": "Frankenjura with Jonas",
+    "start": "2025-07-01",
+    "end": "2025-07-31",
+    "status": "edited",
+    "written_at": "2026-11-29T03:12:00Z",
+    "photos": [
+     "D079065A-1A0C-55E5-94F1-8B3BA8A018A7"
+    ],
+    "people": [
+     {
+      "name": "Jonas Weber",
+      "slug": null,
+      "role": "climbing partner since university",
+      "child": false
+     }
+    ],
+    "excerpt": "Three days of limestone, a borrowed van, and Jonas still belaying like it was 2014.",
+    "counts": {
+     "photos": 63,
+     "memos": 2
+    },
+    "path": null,
+    "rel": null
+   },
+   {
+    "slug": "2025-05",
+    "kind": "month",
+    "label": "May 2025",
+    "title": "Saturday breakfasts",
+    "start": "2025-05-01",
+    "end": "2025-05-31",
+    "status": "edited",
+    "written_at": "2026-11-29T03:12:00Z",
+    "photos": [
+     "A1AE2E94-3205-5772-A4E8-59714C4AFFB4"
+    ],
+    "people": [
+     {
+      "name": "Sam Okafor",
+      "slug": null,
+      "role": "your partner",
+      "child": false
+     },
+     {
+      "name": "Mira",
+      "slug": null,
+      "role": "your daughter",
+      "child": true
+     }
+    ],
+    "excerpt": "Mira decided Saturdays were for pancakes and long breakfasts, and nobody argued.",
+    "counts": {
+     "photos": 49,
+     "memos": 1
+    },
+    "path": null,
+    "rel": null
+   },
+   {
+    "slug": "2025-04",
+    "kind": "month",
+    "label": "April 2025",
+    "title": "Back on the wall",
+    "start": "2025-04-01",
+    "end": "2025-04-30",
+    "status": "edited",
+    "written_at": "2026-11-29T03:12:00Z",
+    "photos": [
+     "99D079B0-A7E6-5A12-8329-8933C1C33BDA"
+    ],
+    "people": [
+     {
+      "name": "Jonas Weber",
+      "slug": null,
+      "role": "climbing partner since university",
+      "child": false
+     }
+    ],
+    "excerpt": "Jonas got you back to the bouldering wall after almost a year off.",
+    "counts": {
+     "photos": 72,
+     "memos": 2
+    },
+    "path": null,
+    "rel": null
+   },
+   {
+    "slug": "2025-02",
+    "kind": "month",
+    "label": "February 2025",
+    "title": "Candles on Oranienstraße",
+    "start": "2025-02-01",
+    "end": "2025-02-28",
+    "status": "edited",
+    "written_at": "2026-11-29T03:12:00Z",
+    "photos": [
+     "78051D0C-5259-5766-90F5-9291B3B3D85F"
+    ],
+    "people": [
+     {
+      "name": "Sam Okafor",
+      "slug": null,
+      "role": "your partner",
+      "child": false
+     }
+    ],
+    "excerpt": "A night out for the two of you, the first since the autumn.",
+    "counts": {
+     "photos": 31,
+     "memos": 1
+    },
+    "path": null,
+    "rel": null
+   }
+  ]
+ },
+ "back": {
+  "written_at": "2026-11-29T03:12:00Z",
+  "based_on": true,
+  "trails": [
+   {
+    "key": "photos",
+    "label": "Photos",
+    "count": 618,
+    "used": 34
+   },
+   {
+    "key": "memos",
+    "label": "Voice memos",
+    "count": 25,
+    "used": 8
+   },
+   {
+    "key": "calendar",
+    "label": "Calendar",
+    "count": 212,
+    "used": 19
+   }
+  ],
+  "since": [],
+  "rows": [
+   {
+    "label": "November 2025",
+    "detail": "88 photos · 3 memos",
+    "slug": "2025-11"
+   },
+   {
+    "label": "September 2025",
+    "detail": "54 photos · 2 memos",
+    "slug": "2025-09"
+   },
+   {
+    "label": "August 2025",
+    "detail": "171 photos · 6 memos",
+    "slug": "2025-08"
+   },
+   {
+    "label": "July 2025",
+    "detail": "63 photos · 2 memos",
+    "slug": "2025-07"
+   },
+   {
+    "label": "May 2025",
+    "detail": "49 photos · 1 memos",
+    "slug": "2025-05"
+   },
+   {
+    "label": "April 2025",
+    "detail": "72 photos · 2 memos",
+    "slug": "2025-04"
+   },
+   {
+    "label": "February 2025",
+    "detail": "31 photos · 1 memos",
+    "slug": "2025-02"
+   }
+  ],
+  "rows_title": "Month by month",
+  "working": [],
+  "questions": [
+   {
+    "question": "You climbed again in April after almost a year off. What brought you back?",
+    "status": "open"
+   }
+  ],
+  "not_connected": []
+ }
+}

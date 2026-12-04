@@ -1,0 +1,144 @@
+{
+ "front": {
+  "piece": {
+   "slug": "2025-08",
+   "kind": "month",
+   "label": "August 2025",
+   "title": "Kites and mountains",
+   "start": "2025-08-01",
+   "end": "2025-08-31",
+   "status": "edited",
+   "written_at": "2026-11-29T03:12:00Z",
+   "photos": [
+    "BDBE8CCC-8901-5B0F-8C6B-01095B8DD086",
+    "908FF2CF-4DBF-514B-A3AB-9AEDD829CADC"
+   ],
+   "people": [
+    {
+     "name": "Sam Okafor",
+     "slug": null,
+     "role": "your partner",
+     "child": false
+    },
+    {
+     "name": "Mira",
+     "slug": null,
+     "role": "your daughter",
+     "child": true
+    },
+    {
+     "name": "Rosa Carter",
+     "slug": null,
+     "role": "your mother, in Manchester",
+     "child": false
+    },
+    {
+     "name": "Jonas Weber",
+     "slug": null,
+     "role": "climbing partner since university",
+     "child": false
+    }
+   ],
+   "excerpt": "The month started up a mountain.",
+   "counts": {
+    "photos": 171,
+    "memos": 6
+   },
+   "path": null,
+   "rel": null
+  },
+  "story": "The month started up a mountain. Sam had booked the hut above Oberstdorf back in March, and for a week the three of you walked every morning and played cards every night. On the Thursday Mira did the whole trail on her own feet and told everyone at the hut about it.\n\n![Above Oberstdorf, the morning Mira walked all of it](photo:BDBE8CCC-8901-5B0F-8C6B-01095B8DD086)\n\nBack in Berlin it was hot and slow. Sam's school started again on the 18th, so the last free Saturday went to Tempelhof with the kite Rosa had posted from Manchester. It went up on the third try and stayed up for an hour.\n\n![Rosa's kite, Tempelhof, 16 August](photo:908FF2CF-4DBF-514B-A3AB-9AEDD829CADC)\n\nJonas came for dinner twice: once to plan the Frankenjura weekend in October, and once just to eat.",
+  "working": [],
+  "trail": [
+   {
+    "slug": "life",
+    "label": "Your life"
+   },
+   {
+    "slug": "2020s",
+    "label": "The 2020s"
+   },
+   {
+    "slug": "2025",
+    "label": "2025"
+   }
+  ],
+  "parent": "2025",
+  "children": [
+   {
+    "slug": "2025-08-04..2025-08-10",
+    "kind": "span",
+    "label": "4–10 August 2025",
+    "title": "A week in the Allgäu",
+    "start": "2025-08-04",
+    "end": "2025-08-10",
+    "status": "edited",
+    "written_at": "2026-11-29T03:12:00Z",
+    "photos": [
+     "BDBE8CCC-8901-5B0F-8C6B-01095B8DD086"
+    ],
+    "people": [
+     {
+      "name": "Sam Okafor",
+      "slug": null,
+      "role": "your partner",
+      "child": false
+     },
+     {
+      "name": "Mira",
+      "slug": null,
+      "role": "your daughter",
+      "child": true
+     }
+    ],
+    "excerpt": "Seven days at the hut above Oberstdorf, and the morning Mira walked the whole trail herself.",
+    "counts": {
+     "photos": 96,
+     "memos": 4
+    },
+    "path": null,
+    "rel": "Notes/life/events/2025/2025-08-04-2025-08-10.md"
+   }
+  ]
+ },
+ "back": {
+  "written_at": "2026-11-29T03:12:00Z",
+  "based_on": true,
+  "trails": [
+   {
+    "key": "photos",
+    "label": "Photos",
+    "count": 171,
+    "used": 14
+   },
+   {
+    "key": "memos",
+    "label": "Voice memos",
+    "count": 6,
+    "used": 2
+   },
+   {
+    "key": "calendar",
+    "label": "Calendar",
+    "count": 19,
+    "used": 4
+   }
+  ],
+  "since": [
+   {
+    "what": "12 photos from Sam's phone, 30 August",
+    "touches": null
+   }
+  ],
+  "rows": [],
+  "rows_title": "Day by day",
+  "working": [],
+  "questions": [
+   {
+    "question": "What did Mira call the kite Rosa sent?",
+    "status": "open"
+   }
+  ],
+  "not_connected": []
+ }
+}

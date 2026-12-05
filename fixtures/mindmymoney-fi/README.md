@@ -88,6 +88,25 @@ Adding the company changed only Daniel's account (his clients' payments moved
 to the company, his salary and dividend arrived): the joint and Noora's exports
 are byte for byte what they were.
 
+## The everyday year
+
+On top of the bills and the first grocery rows sits an **everyday layer**
+(`generate/household_fi/everyday.py`, its own random stream, added last so no
+older row, id or archive id moves): Noora's workday lunches and coffee, Daniel's
+bus tickets and cafés, top-up shops, Friday takeaway, the wine shop (never on a
+Sunday), weekend car-share trips and parking, small wallet payments to friends,
+transfers from Noora to Daniel, cash now and then, a gym, a news and a
+children's streaming subscription, the child benefit, Noora's food money to the
+joint account, her holiday bonus in June and a tax refund in August. The year
+has a shape: Christmas shopping and a thin January, Noora's summer weeks off, a
+rented car and a week at a cottage in Puumala in July, Daniel's trip to the UK
+in September (card rows in GBP; the October phone bill's roaming), Aino's
+gymnastics and swimming terms. About 1 640 rows in all, some 120–140 a month.
+
+Noora and the joint account start the window higher than before (by 1 000 €
+and 800 €, `EVERYDAY_OPENING_TOP_UP` in `model.py`) so neither goes below zero;
+Kuusikko prints no running balance, so no statement row changed for it.
+
 ## What they own
 
 - **Kanerva Invest**, a fund platform: Noora saves 900 € a month into three

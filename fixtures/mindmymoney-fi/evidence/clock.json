@@ -10,14 +10,14 @@
    "bank": "Kuusikko Pankki",
    "holder": "Noora Heikkilä / Daniel Brooks",
    "iban": "FI30 4712 0011 8832 04",
-   "opening": 2412.37
+   "opening": 3212.37
   },
   "kuusikko-noora": {
    "label": "Kuusikko Pankki, käyttötili",
    "bank": "Kuusikko Pankki",
    "holder": "Noora Heikkilä",
    "iban": "FI02 4712 0011 9061 15",
-   "opening": 1188.4
+   "opening": 2188.4
   },
   "saarni-daniel": {
    "label": "Saarni Pankki, käyttötili",

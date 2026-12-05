@@ -7,7 +7,7 @@ Dates are at the epoch, **2026-10-15**. The portals serve every date shifted
 by (today − epoch), so in a run *due epoch +9 days* means due nine days after
 the run's today. `E2E_TODAY=YYYY-MM-DD` fixes today for a replay.
 
-572 rows across 4 accounts, 83 bills behind them.
+1641 rows across 4 accounts, 83 bills behind them.
 One of the accounts is not the household's: `saarni-yritys` belongs to
 Brooks Illustration Oy, Daniel's company, the second set of books (see the end).
 

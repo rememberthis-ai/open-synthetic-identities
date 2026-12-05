@@ -17,6 +17,7 @@ import random
 from dataclasses import asdict, dataclass
 from datetime import date, timedelta
 
+from . import everyday as EV
 from . import model as M
 
 
@@ -434,6 +435,9 @@ def build(seed: int = 42) -> dict:
     txns.sort(key=lambda t: (t.date, t.account, t.id))
     bills.sort(key=lambda b: (b["issued"], b["id"]))
     company["vat"] = _vat(txns, add)
+    # The everyday layer goes in last, on its own random stream, so every row
+    # above keeps its id, its archive id and its place in its day.
+    everyday = EV.layer(add, seed)
     txns.sort(key=lambda t: (t.date, t.account, t.id))
 
     closing = {}

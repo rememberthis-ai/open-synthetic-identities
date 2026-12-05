@@ -26,13 +26,15 @@ KUUSIKKO_HEAD = ["Kirjauspäivä", "Arvopäivä", "Määrä EUROA", "Laji", "Sel
                  "Saaja/Maksaja", "Saajan tilinumero", "Viite", "Viesti",
                  "Arkistointitunnus"]
 LAJI = {"TILISIIRTO": "710", "E-LASKU": "720", "KORTTIOSTO": "106", "PALKKA": "730",
-        "TOISTUVA MAKSU": "721", "OMA SIIRTO": "740", "LAINAN LYHENNYS": "760"}
+        "TOISTUVA MAKSU": "721", "OMA SIIRTO": "740", "LAINAN LYHENNYS": "760",
+        "KÄTEISNOSTO": "104"}
 
 SAARNI_HEAD = ["Date", "Amount", "Payee/Payer", "Account", "Reference", "Message",
                "Type", "Balance"]
 SAARNI_KIND = {"TILISIIRTO": "Transfer", "E-LASKU": "E-invoice", "KORTTIOSTO": "Card",
                "PALKKA": "Salary", "TOISTUVA MAKSU": "Standing order",
-               "OMA SIIRTO": "Own transfer", "LAINAN LYHENNYS": "Loan"}
+               "OMA SIIRTO": "Own transfer", "LAINAN LYHENNYS": "Loan",
+               "KÄTEISNOSTO": "Cash withdrawal"}
 
 
 def _g(t, k):

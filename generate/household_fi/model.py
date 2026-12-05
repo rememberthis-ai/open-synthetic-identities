@@ -140,7 +140,7 @@ ACCOUNTS = {
         "holder": "Noora Heikkilä / Daniel Brooks",
         "iban": iban_fi("47120011883204"),
         "dialect": "kuusikko",
-        "opening": 2412.37,
+        "opening": 2412.37 + 800.00,  # see EVERYDAY_OPENING_TOP_UP
         "receives_einvoices": True,
     },
     "kuusikko-noora": {
@@ -149,7 +149,7 @@ ACCOUNTS = {
         "holder": "Noora Heikkilä",
         "iban": iban_fi("47120011906115"),
         "dialect": "kuusikko",
-        "opening": 1188.40,
+        "opening": 1188.40 + 1000.00,  # see EVERYDAY_OPENING_TOP_UP
         "receives_einvoices": False,
     },
     "saarni-daniel": {
@@ -171,6 +171,15 @@ ACCOUNTS = {
         "receives_einvoices": False,
     },
 }
+
+EVERYDAY_OPENING_TOP_UP = {"kuusikko-joint": 800.00, "kuusikko-noora": 1000.00}
+"""What the everyday layer (`everyday.py`) added to an opening balance. Noora's
+first payday in the window is the 27th of October; her lunches, coffee and gym
+before it took the account below zero from the old 1 188,40, so she starts the
+window 1 000 € higher; the joint account carries Christmas and a thin February
+on 800 € more. Both are Kuusikko accounts, whose export prints no running
+balance, so no statement row changes; only `clock.json`'s opening does.
+Daniel's Saarni account prints one, so its opening stays as it was."""
 
 # ------------------------------------------------------- the second set of books
 

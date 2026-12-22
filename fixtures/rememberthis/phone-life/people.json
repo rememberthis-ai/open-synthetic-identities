@@ -2,6 +2,18 @@
  "me": "Alex Carter",
  "people": [
   {
+   "photos_by_year": {
+    "2017": 60,
+    "2018": 140,
+    "2019": 190,
+    "2020": 130,
+    "2021": 120,
+    "2022": 130,
+    "2023": 140,
+    "2024": 120,
+    "2025": 120,
+    "2026": 90
+   },
    "name": "Sam Okafor",
    "slug": null,
    "relationship": "partner",
@@ -14,13 +26,25 @@
     "2025-05",
     "2025-08",
     "2025-11",
+    "2026-01",
     "2026-03",
+    "2026-05",
     "2026-06"
    ],
    "role": null,
    "child": false
   },
   {
+   "photos_by_year": {
+    "2019": 320,
+    "2020": 300,
+    "2021": 230,
+    "2022": 190,
+    "2023": 170,
+    "2024": 160,
+    "2025": 150,
+    "2026": 110
+   },
    "name": "Mira",
    "slug": null,
    "relationship": "daughter",
@@ -32,12 +56,26 @@
     "2025-05",
     "2025-08",
     "2025-11",
+    "2026-01",
+    "2026-05",
     "2026-06"
    ],
    "role": null,
    "child": true
   },
   {
+   "photos_by_year": {
+    "2014": 30,
+    "2015": 28,
+    "2016": 20,
+    "2018": 16,
+    "2019": 40,
+    "2021": 22,
+    "2023": 20,
+    "2024": 14,
+    "2025": 14,
+    "2026": 8
+   },
    "name": "Rosa Carter",
    "slug": null,
    "relationship": "mother",
@@ -46,12 +84,26 @@
    "last_seen": "2026-10-12",
    "best_photo": null,
    "months": [
-    "2025-08"
+    "2025-08",
+    "2026-05"
    ],
    "role": null,
    "child": false
   },
   {
+   "photos_by_year": {
+    "2014": 90,
+    "2015": 80,
+    "2016": 50,
+    "2017": 30,
+    "2018": 26,
+    "2019": 12,
+    "2021": 8,
+    "2023": 10,
+    "2024": 6,
+    "2025": 46,
+    "2026": 30
+   },
    "name": "Jonas Weber",
    "slug": null,
    "relationship": "friend",
@@ -63,12 +115,20 @@
     "2025-04",
     "2025-07",
     "2025-08",
+    "2026-04",
     "2026-06"
    ],
    "role": null,
    "child": false
   },
   {
+   "photos_by_year": {
+    "2022": 18,
+    "2023": 16,
+    "2024": 14,
+    "2025": 9,
+    "2026": 7
+   },
    "name": "Priya Sharma",
    "slug": null,
    "relationship": null,
@@ -77,12 +137,21 @@
    "last_seen": "2026-06-14",
    "best_photo": null,
    "months": [
-    "2025-09"
+    "2025-09",
+    "2026-02"
    ],
    "role": "client at Northlight",
    "child": false
   },
   {
+   "photos_by_year": {
+    "2018": 12,
+    "2019": 9,
+    "2021": 6,
+    "2023": 5,
+    "2025": 5,
+    "2026": 4
+   },
    "name": "Lena Hoffmann",
    "slug": null,
    "relationship": "friend",
@@ -97,18 +166,31 @@
    "child": false
   },
   {
+   "photos_by_year": {
+    "2016": 14,
+    "2017": 8,
+    "2018": 3,
+    "2019": 2
+   },
    "name": "Tomás Ruiz",
    "slug": null,
    "relationship": "friend",
    "photo_count": 27,
    "first_seen": "2016-09-25",
-   "last_seen": "2025-12-31",
+   "last_seen": "2019-08-17",
    "best_photo": null,
    "months": [],
    "role": null,
    "child": false
   },
   {
+   "photos_by_year": {
+    "2019": 4,
+    "2021": 5,
+    "2023": 5,
+    "2025": 2,
+    "2026": 2
+   },
    "name": "Elif Demir",
    "slug": null,
    "relationship": null,
@@ -121,6 +203,13 @@
    "child": false
   },
   {
+   "photos_by_year": {
+    "2022": 6,
+    "2023": 6,
+    "2024": 4,
+    "2025": 3,
+    "2026": 3
+   },
    "name": "Ben Achterberg",
    "slug": null,
    "relationship": null,
@@ -133,6 +222,11 @@
    "child": false
   },
   {
+   "photos_by_year": {
+    "2024": 9,
+    "2025": 14,
+    "2026": 12
+   },
    "name": "Kai",
    "slug": null,
    "relationship": null,
@@ -145,6 +239,13 @@
    "child": false
   },
   {
+   "photos_by_year": {
+    "2020": 6,
+    "2022": 4,
+    "2024": 2,
+    "2025": 3,
+    "2026": 4
+   },
    "name": "Hannah Weber",
    "slug": null,
    "relationship": "Jonas's partner",
@@ -157,6 +258,11 @@
    "child": false
   },
   {
+   "photos_by_year": {
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
    "name": "Jana Brandt",
    "slug": null,
    "relationship": null,

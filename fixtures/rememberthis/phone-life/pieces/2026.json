@@ -1,0 +1,318 @@
+{
+ "front": {
+  "piece": {
+   "slug": "2026",
+   "kind": "year",
+   "label": "2026",
+   "title": "The year you got your evenings back",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "status": "edited",
+   "written_at": "2026-11-29T03:12:00Z",
+   "photos": [
+    "0F77EBB7-12B7-5906-A5ED-B5F3D71AA483"
+   ],
+   "people": [
+    {
+     "name": "Sam Okafor",
+     "slug": null,
+     "role": "your partner",
+     "child": false
+    },
+    {
+     "name": "Mira",
+     "slug": null,
+     "role": "your daughter",
+     "child": true
+    },
+    {
+     "name": "Jonas Weber",
+     "slug": null,
+     "role": "climbing partner since university",
+     "child": false
+    },
+    {
+     "name": "Priya Sharma",
+     "slug": null,
+     "role": "Northlight, the studio's biggest client",
+     "child": false
+    }
+   ],
+   "excerpt": "It began with snow.",
+   "counts": {
+    "photos": 448,
+    "memos": 17
+   },
+   "path": null,
+   "rel": null
+  },
+  "story": "It began with snow, and Mira wanting to walk to everything. You said no to two clients, and got your evenings back.\n\n![Dinner outside, 27 June](photo:0F77EBB7-12B7-5906-A5ED-B5F3D71AA483)\n\nBy June the three of you were eating in the garden until the lamps came on.",
+  "working": [],
+  "trail": [
+   {
+    "slug": "life",
+    "label": "Your life"
+   },
+   {
+    "slug": "2020s",
+    "label": "The 2020s"
+   }
+  ],
+  "parent": "2020s",
+  "children": [
+   {
+    "slug": "2026-06",
+    "kind": "month",
+    "label": "June 2026",
+    "title": "Lights in the garden",
+    "start": "2026-06-01",
+    "end": "2026-06-30",
+    "status": "edited",
+    "written_at": "2026-11-29T03:12:00Z",
+    "photos": [
+     "0F77EBB7-12B7-5906-A5ED-B5F3D71AA483"
+    ],
+    "people": [
+     {
+      "name": "Sam Okafor",
+      "slug": null,
+      "role": "your partner",
+      "child": false
+     },
+     {
+      "name": "Mira",
+      "slug": null,
+      "role": "your daughter",
+      "child": true
+     },
+     {
+      "name": "Jonas Weber",
+      "slug": null,
+      "role": "climbing partner since university",
+      "child": false
+     }
+    ],
+    "excerpt": "A climbing competition, a last day of school, and dinner outside until the lamps came on.",
+    "counts": {
+     "photos": 143,
+     "memos": 5
+    },
+    "path": null,
+    "rel": null
+   },
+   {
+    "slug": "2026-05",
+    "kind": "month",
+    "label": "May 2026",
+    "title": "The kite, again",
+    "start": "2026-05-01",
+    "end": "2026-05-31",
+    "status": "edited",
+    "written_at": "2026-11-29T03:12:00Z",
+    "photos": [
+     "88C833F1-0B9C-51CD-8D8E-2111F888A3F0"
+    ],
+    "people": [
+     {
+      "name": "Sam Okafor",
+      "slug": null,
+      "role": "your partner",
+      "child": false
+     },
+     {
+      "name": "Mira",
+      "slug": null,
+      "role": "your daughter",
+      "child": true
+     }
+    ],
+    "excerpt": "Rosa's kite came out of the cupboard for its second summer.",
+    "counts": {
+     "photos": 92,
+     "memos": 3
+    },
+    "path": null,
+    "rel": null
+   },
+   {
+    "slug": "2026-04",
+    "kind": "month",
+    "label": "April 2026",
+    "title": "Late nights with Jonas",
+    "start": "2026-04-01",
+    "end": "2026-04-30",
+    "status": "edited",
+    "written_at": "2026-11-29T03:12:00Z",
+    "photos": [
+     "10B2DA8D-B71C-52F0-952C-2E7D0344CFDC"
+    ],
+    "people": [
+     {
+      "name": "Jonas Weber",
+      "slug": null,
+      "role": "climbing partner since university",
+      "child": false
+     }
+    ],
+    "excerpt": "The wall closes at eleven, and most Saturdays you were the last two out.",
+    "counts": {
+     "photos": 58,
+     "memos": 2
+    },
+    "path": null,
+    "rel": null
+   },
+   {
+    "slug": "2026-03",
+    "kind": "month",
+    "label": "March 2026",
+    "title": "A quieter studio",
+    "start": "2026-03-01",
+    "end": "2026-03-31",
+    "status": "edited",
+    "written_at": "2026-11-29T03:12:00Z",
+    "photos": [
+     "ACBFF9FB-BC17-5384-8B6D-8C4EFB0340A2"
+    ],
+    "people": [
+     {
+      "name": "Sam Okafor",
+      "slug": null,
+      "role": "your partner",
+      "child": false
+     }
+    ],
+    "excerpt": "Fewer clients, longer mornings, and home before dinner.",
+    "counts": {
+     "photos": 41,
+     "memos": 2
+    },
+    "path": null,
+    "rel": null
+   },
+   {
+    "slug": "2026-02",
+    "kind": "month",
+    "label": "February 2026",
+    "title": "One big pitch",
+    "start": "2026-02-01",
+    "end": "2026-02-28",
+    "status": "edited",
+    "written_at": "2026-11-29T03:12:00Z",
+    "photos": [
+     "63E046C2-D701-5FBC-8C69-A6F32531567F"
+    ],
+    "people": [
+     {
+      "name": "Priya Sharma",
+      "slug": null,
+      "role": "Northlight, the studio's biggest client",
+      "child": false
+     }
+    ],
+    "excerpt": "Four weeks on one presentation, and a yes at the end of it.",
+    "counts": {
+     "photos": 37,
+     "memos": 2
+    },
+    "path": null,
+    "rel": null
+   },
+   {
+    "slug": "2026-01",
+    "kind": "month",
+    "label": "January 2026",
+    "title": "Snow in the park",
+    "start": "2026-01-01",
+    "end": "2026-01-31",
+    "status": "edited",
+    "written_at": "2026-11-29T03:12:00Z",
+    "photos": [
+     "5FF84E99-8C3D-5FF4-951D-F8D415CF14D6"
+    ],
+    "people": [
+     {
+      "name": "Sam Okafor",
+      "slug": null,
+      "role": "your partner",
+      "child": false
+     },
+     {
+      "name": "Mira",
+      "slug": null,
+      "role": "your daughter",
+      "child": true
+     }
+    ],
+    "excerpt": "It snowed for a week, and Mira wanted to walk to everything.",
+    "counts": {
+     "photos": 77,
+     "memos": 3
+    },
+    "path": null,
+    "rel": null
+   }
+  ]
+ },
+ "back": {
+  "written_at": "2026-11-29T03:12:00Z",
+  "based_on": true,
+  "trails": [
+   {
+    "key": "photos",
+    "label": "Photos",
+    "count": 448,
+    "used": 31
+   },
+   {
+    "key": "memos",
+    "label": "Voice memos",
+    "count": 17,
+    "used": 6
+   },
+   {
+    "key": "calendar",
+    "label": "Calendar",
+    "count": 164,
+    "used": 15
+   }
+  ],
+  "since": [],
+  "rows": [
+   {
+    "label": "June 2026",
+    "detail": "143 photos · 5 memos",
+    "slug": "2026-06"
+   },
+   {
+    "label": "May 2026",
+    "detail": "92 photos · 3 memos",
+    "slug": "2026-05"
+   },
+   {
+    "label": "April 2026",
+    "detail": "58 photos · 2 memos",
+    "slug": "2026-04"
+   },
+   {
+    "label": "March 2026",
+    "detail": "41 photos · 2 memos",
+    "slug": "2026-03"
+   },
+   {
+    "label": "February 2026",
+    "detail": "37 photos · 2 memos",
+    "slug": "2026-02"
+   },
+   {
+    "label": "January 2026",
+    "detail": "77 photos · 3 memos",
+    "slug": "2026-01"
+   }
+  ],
+  "rows_title": "Month by month",
+  "working": [],
+  "questions": [],
+  "not_connected": []
+ }
+}
